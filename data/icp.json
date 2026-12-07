@@ -1,0 +1,15 @@
+{
+  "name": "Example ICP: regional logistics software buyers (synthetic)",
+  "missing": "reweight",
+  "min_coverage": 0.6,
+  "criteria": [
+    {"id": "industry", "field": "industry", "weight": 30, "type": "match",
+     "accept": ["logistics software", "supply chain software"], "partial": ["data services"], "partial_score": 0.5},
+    {"id": "size", "field": "employees", "weight": 25, "type": "range", "min": 50, "max": 500, "soft": 25},
+    {"id": "region", "field": "country", "weight": 15, "type": "match",
+     "accept": ["netherlands", "united kingdom", "germany"], "partial": ["portugal"], "partial_score": 0.5},
+    {"id": "title", "field": "contact_title", "weight": 20, "type": "keywords", "terms": ["operations", "logistics", "supply chain"], "any": true},
+    {"id": "signal", "field": "recent_signal", "weight": 10, "type": "keywords", "terms": ["hiring", "expansion", "new warehouse"], "any": true}
+  ],
+  "bands": [{"name": "strong fit", "min": 75}, {"name": "possible fit", "min": 45}]
+}
