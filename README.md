@@ -1,5 +1,10 @@
 # ICP Lead Scoring Engine
 
+<!-- brand:cover -->
+![Cover graphic for ICP Lead Scoring Engine: navy background, the B2B Lead Warriors name in teal and a small network of connected points](docs/cover.svg)
+<!-- /brand:cover -->
+
+
 A small, configurable engine that scores leads against an ideal customer profile (ICP) and **shows its working**: every score comes with per-criterion points, evidence text and a data-coverage figure, and leads with too little data are left unranked instead of being scored on guesses.
 
 > **Limits you should know**
@@ -61,7 +66,7 @@ Fields that are present but unreadable (for example "about a hundred" in a numbe
 
 ## Tests
 
-20 tests with hand-computed expected scores, evidence text, missing-data modes, thresholds, tie-breaks, determinism, config validation and the CLI.
+20 core tests (plus 6 branding and sample-output tests) with hand-computed expected scores, evidence text, missing-data modes, thresholds, tie-breaks, determinism, config validation and the CLI.
 
 ## Known limits
 
@@ -70,3 +75,62 @@ Fields that are present but unreadable (for example "about a hundred" in a numbe
 - Scores have not been compared with real conversion data.
 
 MIT licence. Part of the [B2B Lead Warriors portfolio](https://tazmir5566.github.io/tazmir5566/).
+
+<!-- brand:start -->
+## Business problem
+
+Lead lists are long and a gut-feel priority order cannot be explained or repeated.
+
+## Approach
+
+A configurable weighted score against an ideal customer profile, with evidence text for each criterion and explicit handling of missing data.
+
+## Sample output (demo)
+
+![Demo output chart for ICP Lead Scoring Engine on synthetic data: lead ranking at a glance, with the figures listed in the table below](docs/sample-output.svg)
+
+The same figures as text (demo, synthetic data; produced by this repository's code, example ICP config, 7 synthetic leads):
+
+| Measure | Value |
+| --- | --- |
+| Leads scored | 7 |
+| Ranked | 6 |
+| Left unranked (too little data) | 1 |
+| Top score | 100.0 |
+| Score out of 100 (ranked leads): L-001 Northwind Freight Software | 100.0 |
+| Score out of 100 (ranked leads): L-004 Oakline Supply Chain | 100.0 |
+| Score out of 100 (ranked leads): L-007 Fernhill Fleet | 87.5 |
+| Score out of 100 (ranked leads): L-006 Tallis Route Planning | 72.2 |
+| Score out of 100 (ranked leads): L-002 Harbor Analytics | 38.9 |
+| Score out of 100 (ranked leads): L-003 BrightCart | 35.0 |
+
+Regenerate the image with `python -m tools.make_sample_output`; a test fails if the committed image no longer matches what the code produces.
+
+## Features
+
+- Match, range and keyword criteria with weights and bands
+- Missing-data modes (reweight or zero) and a minimum-coverage rule
+- Per-lead explanation and CSV/JSON/text outputs
+- Deterministic ranking with documented tie-breaks
+
+## Test evidence
+
+- Command: `python -m unittest discover -s tests -t . -v`
+- 26 automated tests, all passing in a local run on December 8, 2026. The same command runs in GitHub Actions on every push.
+- Included: tests that check the sample-output image is reproducible from the code, the cover is accessible, and the README keeps its business links.
+- Limitation: Weights are set by a person and have not been validated against real outcomes; the score is a prioritisation aid.
+
+## Client benefits
+
+- Every score can be explained line by line
+- Weights are yours to change and re-run
+- Leads with too little data are not ranked on guesses
+
+These describe what the method provides on a sample, not results achieved for any client.
+
+## Work with me
+
+Need lead research, data cleaning or CRM-ready enrichment done carefully? [B2B Lead Warriors](https://www.b2bleadwarriors.com/) · [Contact](https://www.b2bleadwarriors.com/contact/) · [Upwork profile](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+
+Upwork figures as of December 8, 2026, from an account screenshot provided by Tazmir Hossain: Top Rated Plus, 99% Job Success, $200K+ earned, 680+ total jobs (all contracts, not only completed ones), 17,500+ hours. This repository is a demonstration on synthetic data, not client work.
+<!-- /brand:end -->

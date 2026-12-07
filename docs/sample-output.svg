@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 492" width="1200" height="492" role="img" aria-labelledby="t d">
+<title id="t">Demo output: Lead ranking at a glance</title>
+<desc id="d">Lead ranking at a glance. Demo output on synthetic data. Key figures: Leads scored 7; Ranked 6; Left unranked (too little data) 1; Top score 100.0. Score out of 100 (ranked leads): L-001 Northwind Freight Software 100.0; L-004 Oakline Supply Chain 100.0; L-007 Fernhill Fleet 87.5; L-006 Tallis Route Planning 72.2; L-002 Harbor Analytics 38.9; L-003 BrightCart 35.0.</desc>
+<rect width="1200" height="492" fill="#0A1728"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<rect x="32" y="24" width="262" height="28" rx="14" fill="none" stroke="#45D4C3"/>
+<text x="48" y="43" font-size="14" font-weight="700" letter-spacing="1" fill="#45D4C3">DEMO OUTPUT · SYNTHETIC</text>
+<text x="308" y="43" font-size="15" fill="#A9B8CC">example ICP config, 7 synthetic leads</text>
+<text x="32" y="92" font-size="26" font-weight="700" fill="#E8EEF5">Lead ranking at a glance</text>
+<rect x="32" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="48" y="152" font-size="34" font-weight="700" fill="#45D4C3">7</text>
+<text x="48" y="177" font-size="14" fill="#A9B8CC">Leads scored</text>
+<rect x="320" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="336" y="152" font-size="34" font-weight="700" fill="#45D4C3">6</text>
+<text x="336" y="177" font-size="14" fill="#A9B8CC">Ranked</text>
+<rect x="608" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="624" y="152" font-size="34" font-weight="700" fill="#45D4C3">1</text>
+<text x="624" y="177" font-size="14" fill="#A9B8CC">Left unranked (too little data)</text>
+<rect x="896" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="912" y="152" font-size="34" font-weight="700" fill="#45D4C3">100.0</text>
+<text x="912" y="177" font-size="14" fill="#A9B8CC">Top score</text>
+<text x="32" y="222" font-size="15" font-weight="600" fill="#E8EEF5">Score out of 100 (ranked leads)</text>
+<text x="32" y="255" font-size="14" fill="#E8EEF5">L-001 Northwind Freight Software</text>
+<rect x="300" y="241" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="255" font-size="14" fill="#E8EEF5">100.0</text>
+<text x="32" y="289" font-size="14" fill="#E8EEF5">L-004 Oakline Supply Chain</text>
+<rect x="300" y="275" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="289" font-size="14" fill="#E8EEF5">100.0</text>
+<text x="32" y="323" font-size="14" fill="#E8EEF5">L-007 Fernhill Fleet</text>
+<rect x="300" y="309" width="455" height="18" rx="3" fill="#45D4C3"/>
+<text x="765" y="323" font-size="14" fill="#E8EEF5">87.5</text>
+<text x="32" y="357" font-size="14" fill="#E8EEF5">L-006 Tallis Route Planning</text>
+<rect x="300" y="343" width="375" height="18" rx="3" fill="#45D4C3"/>
+<text x="685" y="357" font-size="14" fill="#E8EEF5">72.2</text>
+<text x="32" y="391" font-size="14" fill="#E8EEF5">L-002 Harbor Analytics</text>
+<rect x="300" y="377" width="202" height="18" rx="3" fill="#45D4C3"/>
+<text x="512" y="391" font-size="14" fill="#E8EEF5">38.9</text>
+<text x="32" y="425" font-size="14" fill="#E8EEF5">L-003 BrightCart</text>
+<rect x="300" y="411" width="182" height="18" rx="3" fill="#45D4C3"/>
+<text x="492" y="425" font-size="14" fill="#E8EEF5">35.0</text>
+<text x="32" y="474" font-size="13" fill="#A9B8CC">Figures are counts produced by this repository's code on its own synthetic sample. Not client results.</text>
+</g></svg>
